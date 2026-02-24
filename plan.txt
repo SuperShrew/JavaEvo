@@ -1,0 +1,12 @@
+Tile based?
+
+neural networks: weights for each action from 1.0 to -1.0.
+also all positive changes to the organism will cost more to reproduce and possibly more to maintain (stats not brain)
+use scent for detecting walls, food, and possibly other microbes. get the average direction of food (could be multiple). this means there will be much less nodes in the brain and performance will not be impacted
+to calculate this scent, get number of food tiles in each direction and get highest value out of options (possibly)
+
+player overseer or playing as microbe
+
+possibly each microbe is just one tile with all stats, and each stats affects the colour of one part of the tiled entity
+
+step one: create class for tile and derive a sublclass of that as "microbe"
